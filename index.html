@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queen of Clean | Professional House Cleaning Purley, London</title>
+    <meta name="description" content="Premium local house cleaning service in Purley, South London. Royal standards by Chantelle. Fully insured, DBS checked, and eco-friendly options.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#1B2B41',
+                        gold: '#D4AF37',
+                        sage: '#8DA399',
+                        pearl: '#F9F9F9',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="bg-white">
+
+    <!-- Header / Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <img src="assets/logo-crown.svg" alt="QoC Crown" class="w-8 h-8">
+                <div class="flex flex-col">
+                    <span class="text-navy font-royal text-xl leading-tight font-bold">Queen of Clean</span>
+                    <span class="text-[10px] uppercase tracking-widest text-gold font-semibold">Purley • London</span>
+                </div>
+            </a>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#home" class="text-navy hover:text-gold transition-colors font-medium">Home</a>
+                <a href="#services" class="text-navy hover:text-gold transition-colors font-medium">Services</a>
+                <a href="#about" class="text-navy hover:text-gold transition-colors font-medium">About Chantelle</a>
+                <a href="#areas" class="text-navy hover:text-gold transition-colors font-medium">Areas We Cover</a>
+                <a href="#contact" class="text-navy hover:text-gold transition-colors font-medium">Contact</a>
+                <div class="flex items-center space-x-4 pl-4 border-l border-gray-200">
+                    <a href="tel:02081234567" class="text-navy font-bold hover:text-gold transition-colors text-sm">020 8123 4567</a>
+                    <button class="open-quote-modal px-6 py-2.5 btn-gold rounded-full text-sm font-semibold tracking-wide shadow-lg shadow-gold/20">
+                        Get a Free Quote
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-navy focus:outline-none">
+                <i data-lucide="menu" class="w-8 h-8"></i>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 right-0 glass-dark text-white p-8 flex flex-col space-y-6 shadow-2xl">
+            <a href="#home" class="text-xl font-medium">Home</a>
+            <a href="#services" class="text-xl font-medium">Services</a>
+            <a href="#about" class="text-xl font-medium">About Chantelle</a>
+            <a href="#areas" class="text-xl font-medium">Areas We Cover</a>
+            <a href="#reviews" class="text-xl font-medium">Reviews</a>
+            <a href="#contact" class="text-xl font-medium">Contact</a>
+            <div class="pt-6 border-t border-white/10 flex flex-col space-y-4">
+                <a href="tel:02081234567" class="text-gold text-lg font-bold">020 8123 4567</a>
+                <button class="open-quote-modal w-full py-4 btn-gold rounded-xl font-bold">Get a Free Quote</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-navy">
+        <!-- Background Elements -->
+        <div class="absolute inset-0 z-0">
+            <img src="assets/hero-kitchen.png" alt="Pristine luxury kitchen" class="w-full h-full object-cover opacity-60">
+            <div class="absolute inset-0 bg-gradient-to-r from-navy via-navy/80 to-transparent"></div>
+        </div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-24">
+                <div class="lg:w-3/5 animate-fade-in active">
+                    <span class="inline-block text-gold font-semibold tracking-[0.2em] uppercase text-sm mb-4 border-b border-gold pb-1">
+                        Meet Your Queen of Clean
+                    </span>
+                    <h1 class="text-5xl md:text-7xl text-white font-royal leading-tight mb-6">
+                        Chantelle – Professional & <br>
+                        <span class="italic text-gold-light">Trustworthy</span> Cleaning
+                    </h1>
+                    <p class="text-xl text-white/90 mb-10 leading-relaxed font-light max-w-2xl">
+                        Sparkling homes, stress-free living. Royal standards with a personal touch. Dedicated cleaning services across Purley and South London.
+                    </p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6">
+                        <a href="#contact" class="px-10 py-4 btn-gold rounded-full text-center font-bold text-lg tracking-wide shadow-xl shadow-gold/30">
+                            Book Your Clean
+                        </a>
+                        <button class="open-quote-modal px-10 py-4 glass border-white/30 text-white rounded-full text-center font-bold text-lg tracking-wide hover:bg-white/10 transition-all">
+                            Get an Instant Quote
+                        </button>
+                    </div>
+                    
+                    <!-- Trust Signals -->
+                    <div class="mt-16 flex flex-wrap gap-6 items-center text-white/80 text-sm font-medium">
+                        <div class="flex items-center space-x-2">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-gold"></i>
+                            <span>Fully Insured</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i data-lucide="shield-check" class="w-5 h-5 text-gold"></i>
+                            <span>DBS Checked</span>
+                        </div>
+                        <div class="flex items-center space-x-2 text-gold">
+                            <div class="flex">
+                                <i data-lucide="star" class="w-4 h-4 fill-gold"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-gold"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-gold"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-gold"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-gold"></i>
+                            </div>
+                            <span class="text-white/80 ml-2">5-Star Rated</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Photo of Chantelle -->
+                <div class="lg:w-2/5 relative animate-fade-in active" style="animation-delay: 0.3s;">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-gold blur-[80px] opacity-20 -z-10"></div>
+                        <div class="rounded-[3rem] overflow-hidden border-4 border-white/10 shadow-2xl relative">
+                            <img src="assets/chantelle.png" alt="Chantelle Cleaning" class="w-full h-auto">
+                            <!-- Float Badge -->
+                            <div class="absolute bottom-6 left-6 right-6 glass p-4 rounded-2xl border-white/20 flex items-center space-x-3 text-navy">
+                                <div class="w-10 h-10 bg-gold rounded-full flex items-center justify-center">
+                                    <i data-lucide="heart" class="w-6 h-6 text-navy fill-navy"></i>
+                                </div>
+                                <div>
+                                    <p class="text-[10px] font-bold uppercase tracking-tighter opacity-70">Your local expert</p>
+                                    <p class="text-sm font-royal font-bold">Chantelle Roberts</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Decorative shapes -->
+                        <div class="absolute -top-6 -right-6 w-12 h-12 border-t-2 border-r-2 border-gold opacity-50 text-gold"></div>
+                        <div class="absolute -bottom-6 -left-6 w-12 h-12 border-b-2 border-l-2 border-gold opacity-50 text-gold"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-pearl">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16 animate-fade-in">
+                <h2 class="text-gold font-royal text-2xl mb-2">Our Services</h2>
+                <h3 class="text-4xl md:text-5xl text-navy font-royal mb-6">Royal Standards for Every Room</h3>
+                <p class="text-text-muted text-lg">We offer a range of bespoke cleaning packages tailored to your lifestyle and home requirements.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 animate-fade-in">
+                    <div class="w-14 h-14 bg-sage/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="calendar" class="w-7 h-7 text-sage"></i>
+                    </div>
+                    <h4 class="text-2xl text-navy font-royal mb-4">Regular Cleaning</h4>
+                    <p class="text-text-muted mb-6 leading-relaxed">Weekly or fortnightly cleans to keep your home consistently beautiful and fresh.</p>
+                    <div class="flex justify-between items-center pt-6 border-t border-gray-50">
+                        <span class="text-navy font-bold">From £18/hr</span>
+                        <a href="#contact" class="text-gold font-bold hover:underline">Book Now →</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 animate-fade-in">
+                    <div class="w-14 h-14 bg-gold/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="sparkles" class="w-7 h-7 text-gold"></i>
+                    </div>
+                    <h4 class="text-2xl text-navy font-royal mb-4">Deep Spring Cleans</h4>
+                    <p class="text-text-muted mb-6 leading-relaxed">A meticulous top-to-bottom clean focusing on every hidden corner and surface.</p>
+                    <div class="flex justify-between items-center pt-6 border-t border-gray-50">
+                        <span class="text-navy font-bold">From £80</span>
+                        <a href="#contact" class="text-gold font-bold hover:underline">Book Now →</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 animate-fade-in">
+                    <div class="w-14 h-14 bg-navy/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="key" class="w-7 h-7 text-navy"></i>
+                    </div>
+                    <h4 class="text-2xl text-navy font-royal mb-4">End of Tenancy</h4>
+                    <p class="text-text-muted mb-6 leading-relaxed">Professional move-in/out cleans designed to help you secure your full deposit refund.</p>
+                    <div class="flex justify-between items-center pt-6 border-t border-gray-50">
+                        <span class="text-navy font-bold">From £120</span>
+                        <a href="#contact" class="text-gold font-bold hover:underline">Book Now →</a>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 animate-fade-in">
+                    <div class="w-14 h-14 bg-orange-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="flame" class="w-7 h-7 text-orange-600"></i>
+                    </div>
+                    <h4 class="text-2xl text-navy font-royal mb-4">Oven & Kitchen Deep Clean</h4>
+                    <p class="text-text-muted mb-6 leading-relaxed">Degreasing and detailing your kitchen, including specialized eco-friendly oven cleaning.</p>
+                    <div class="flex justify-between items-center pt-6 border-t border-gray-50">
+                        <span class="text-navy font-bold">From £45</span>
+                        <a href="#contact" class="text-gold font-bold hover:underline">Book Now →</a>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 animate-fade-in">
+                    <div class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="droplets" class="w-7 h-7 text-blue-600"></i>
+                    </div>
+                    <h4 class="text-2xl text-navy font-royal mb-4">Bathroom Valet</h4>
+                    <p class="text-text-muted mb-6 leading-relaxed">Intense descaling and sanitisation to make your bathroom look like a luxury spa showroom.</p>
+                    <div class="flex justify-between items-center pt-6 border-t border-gray-50">
+                        <span class="text-navy font-bold">From £40</span>
+                        <a href="#contact" class="text-gold font-bold hover:underline">Book Now →</a>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 animate-fade-in">
+                    <div class="w-14 h-14 bg-green-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="leaf" class="w-7 h-7 text-green-600"></i>
+                    </div>
+                    <h4 class="text-2xl text-navy font-royal mb-4">Eco-Friendly Cleaning</h4>
+                    <p class="text-text-muted mb-6 leading-relaxed">Using 100% non-toxic, plant-based products—safe for pets, children, and the environment.</p>
+                    <div class="flex justify-between items-center pt-6 border-t border-gray-50">
+                        <span class="text-navy font-bold">No extra cost</span>
+                        <a href="#contact" class="text-gold font-bold hover:underline">Book Now →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-wrap justify-center gap-12 text-center">
+                <div class="max-w-[150px] animate-fade-in">
+                    <div class="mb-4 text-gold flex justify-center"><i data-lucide="clock" class="w-10 h-10"></i></div>
+                    <h5 class="text-navy font-bold font-royal mb-2">Reliable & Punctual</h5>
+                </div>
+                <div class="max-w-[150px] animate-fade-in">
+                    <div class="mb-4 text-gold flex justify-center"><i data-lucide="search" class="w-10 h-10"></i></div>
+                    <h5 class="text-navy font-bold font-royal mb-2">Attention to Detail</h5>
+                </div>
+                <div class="max-w-[150px] animate-fade-in">
+                    <div class="mb-4 text-gold flex justify-center"><i data-lucide="shield-check" class="w-10 h-10"></i></div>
+                    <h5 class="text-navy font-bold font-royal mb-2">Fully Vetted Cleaners</h5>
+                </div>
+                <div class="max-w-[150px] animate-fade-in">
+                    <div class="mb-4 text-gold flex justify-center"><i data-lucide="thumbs-up" class="w-10 h-10"></i></div>
+                    <h5 class="text-navy font-bold font-royal mb-2">Satisfaction Guaranteed</h5>
+                </div>
+                <div class="max-w-[150px] animate-fade-in">
+                    <div class="mb-4 text-gold flex justify-center"><i data-lucide="home" class="w-10 h-10"></i></div>
+                    <h5 class="text-navy font-bold font-royal mb-2">Local & Personal</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Chantelle Section -->
+    <section id="about" class="py-24 bg-navy text-white overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2 relative animate-fade-in">
+                    <div class="relative z-10 rounded-[3rem] overflow-hidden border-8 border-white/5 shadow-2xl group">
+                        <img src="assets/chantelle.png" alt="Chantelle - Queen of Clean" class="w-full group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    </div>
+                    <!-- Decorative Element -->
+                    <div class="absolute -bottom-10 -right-10 w-64 h-64 bg-gold/10 rounded-full blur-3xl z-0"></div>
+                    <div class="absolute -top-10 -left-10 w-48 h-48 bg-sage/5 rounded-full blur-2xl z-0"></div>
+                </div>
+                <div class="lg:w-1/2 animate-fade-in">
+                    <div class="inline-block py-1 px-3 bg-gold/10 border border-gold/20 rounded-full text-gold text-xs font-bold uppercase tracking-widest mb-4">
+                        The Founder's Story
+                    </div>
+                    <h2 class="text-white font-royal text-4xl md:text-5xl mb-8 leading-tight">"I treat every home like <span class="italic text-gold">my own."</span></h2>
+                    <div class="space-y-6 text-white/80 text-lg leading-relaxed mb-10">
+                        <p>
+                            Hi, I'm <span class="text-gold font-bold">Chantelle</span>, your Queen of Clean. My journey started with a simple belief: that a clean home is the foundation for a peaceful life.
+                        </p>
+                        <p>
+                            With years of experience delivering exceptional standards across Purley and South London, I personally oversee every job. I'm not just a cleaning service; I'm a partner in maintaining your sanctuary.
+                        </p>
+                        <p>
+                            From the meticulous way I fold your towels to the streak-free finish on your crystal, royal attention to detail isn't just a promise—it's my standard. I provide a trustworthy, organized service that allows you to reclaim your time.
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-6 p-6 bg-white/5 rounded-3xl border border-white/10">
+                        <div class="w-16 h-16 bg-gold rounded-2xl flex items-center justify-center shadow-lg shadow-gold/20">
+                            <img src="assets/logo-crown.svg" class="w-10 h-10">
+                        </div>
+                        <div>
+                            <p class="font-royal text-2xl text-gold">Chantelle Roberts</p>
+                            <p class="text-sm text-white/50 uppercase tracking-[0.2em] font-medium">Founder & Lead Specialist</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Areas We Cover Section -->
+    <section id="areas" class="py-24 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-gold font-royal text-2xl mb-2">Service Areas</h2>
+            <h3 class="text-4xl text-navy font-royal mb-12">South London's Favourite Local Cleaner</h3>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 animate-fade-in">
+                <div class="p-6 rounded-2xl border border-gray-100 bg-pearl hover:border-gold transition-all group">
+                    <span class="text-navy font-bold group-hover:text-gold">Purley</span>
+                    <p class="text-[10px] text-text-muted">CR8</p>
+                </div>
+                <div class="p-6 rounded-2xl border border-gray-100 bg-pearl hover:border-gold transition-all group">
+                    <span class="text-navy font-bold group-hover:text-gold">Croydon</span>
+                    <p class="text-[10px] text-text-muted">CR0, CR2, CR9</p>
+                </div>
+                <div class="p-6 rounded-2xl border border-gray-100 bg-pearl hover:border-gold transition-all group">
+                    <span class="text-navy font-bold group-hover:text-gold">Coulsdon</span>
+                    <p class="text-[10px] text-text-muted">CR5</p>
+                </div>
+                <div class="p-6 rounded-2xl border border-gray-100 bg-pearl hover:border-gold transition-all group">
+                    <span class="text-navy font-bold group-hover:text-gold">Kenley</span>
+                    <p class="text-[10px] text-text-muted">CR8</p>
+                </div>
+                <div class="p-6 rounded-2xl border border-gray-100 bg-pearl hover:border-gold transition-all group">
+                    <span class="text-navy font-bold group-hover:text-gold">Sanderstead</span>
+                    <p class="text-[10px] text-text-muted">CR2</p>
+                </div>
+                <div class="p-6 rounded-2xl border border-gray-100 bg-pearl hover:border-gold transition-all group">
+                    <span class="text-navy font-bold group-hover:text-gold">Wallington</span>
+                    <p class="text-[10px] text-text-muted">SM6</p>
+                </div>
+                <div class="p-6 rounded-2xl border border-gray-100 bg-pearl hover:border-gold transition-all group">
+                    <span class="text-navy font-bold group-hover:text-gold">Whyteleafe</span>
+                    <p class="text-[10px] text-text-muted">CR3</p>
+                </div>
+                <div class="p-6 rounded-2xl border border-gray-100 bg-pearl hover:border-gold transition-all group">
+                    <span class="text-navy font-bold group-hover:text-gold">South Croydon</span>
+                    <p class="text-[10px] text-text-muted">CR2</p>
+                </div>
+            </div>
+            <p class="mt-12 text-text-muted italic">Don't see your area? <a href="#contact" class="text-gold font-bold underline">Contact us</a> to check our availability.</p>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="reviews" class="py-24 bg-pearl">
+        <div class="container mx-auto px-6">
+            <h3 class="text-4xl text-center text-navy font-royal mb-16">What Our Clients Say</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white p-10 rounded-3xl shadow-sm border border-gray-50 animate-fade-in">
+                    <div class="flex text-gold mb-6"><i data-lucide="star" class="w-4 h-4 fill-gold"></i><i data-lucide="star" class="w-4 h-4 fill-gold"></i><i data-lucide="star" class="w-4 h-4 fill-gold"></i><i data-lucide="star" class="w-4 h-4 fill-gold"></i><i data-lucide="star" class="w-4 h-4 fill-gold"></i></div>
+                    <p class="text-text-dark italic mb-8 leading-relaxed">"Chantelle is absolutely incredible. Since starting her weekly service, our home in West Purley has never looked better. Her attention to detail is second to none!"</p>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-10 bg-sage rounded-full flex items-center justify-center text-white font-bold">SH</div>
+                        <span class="font-bold text-navy">Sarah H., Purley</span>
+                    </div>
+                </div>
+                <!-- Review 2 -->
+                <div class="bg-white p-10 rounded-3xl shadow-sm border border-gray-50 animate-fade-in" style="animation-delay: 0.2s;">
+                    <div class="flex text-gold mb-6"><i data-lucide="star" class="w-4 h-4 fill-gold"></i><i data-lucide="star" class="w-4 h-4 fill-gold"></i><i data-lucide="star" class="w-4 h-4 fill-gold"></i><i data-lucide="star" class="w-4 h-4 fill-gold"></i><i data-lucide="star" class="w-4 h-4 fill-gold"></i></div>
+                    <p class="text-text-dark italic mb-8 leading-relaxed">"The best decision I made was hiring Queen of Clean for an end-of-tenancy clean. Professional, punctual, and very easy to communicate with. Highly recommend!"</p>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-10 bg-navy rounded-full flex items-center justify-center text-white font-bold">JM</div>
+                        <span class="font-bold text-navy">James M., Croydon</span>
+                    </div>
+                </div>
+                <!-- Review 3 -->
+                <div class="bg-white p-10 rounded-3xl shadow-sm border border-gray-50 animate-fade-in" style="animation-delay: 0.4s;">
+                    <div class="flex text-gold mb-6"><i data-lucide="star" class="w-4 h-4 fill-gold"></i><i data-lucide="star" class="w-4 h-4 fill-gold"></i><i data-lucide="star" class="w-4 h-4 fill-gold"></i><i data-lucide="star" class="w-4 h-4 fill-gold"></i><i data-lucide="star" class="w-4 h-4 fill-gold"></i></div>
+                    <p class="text-text-dark italic mb-8 leading-relaxed">"Chantelle is trustworthy and efficient. I love coming home to an organized, clean house after a long shift. The eco-friendly options are a huge plus for us."</p>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-10 bg-gold rounded-full flex items-center justify-center text-white font-bold">EB</div>
+                        <span class="font-bold text-navy">Emma B., Kenley</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h3 class="text-3xl font-royal text-navy text-center mb-12">Frequently Asked Questions</h3>
+            <div class="space-y-4">
+                <div class="faq-item border border-gray-100 rounded-2xl hover:border-gold transition-colors">
+                    <button class="faq-question w-full flex justify-between items-center p-6 text-left font-bold text-navy">
+                        Do you bring your own cleaning supplies?
+                        <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer hidden p-6 pt-0 text-text-muted border-t border-gray-50">
+                        Yes, I provide all premium and eco-friendly cleaning supplies and equipment. However, if you have specific products you'd like me to use, I'm more than happy to accommodate.
+                    </div>
+                </div>
+                <div class="faq-item border border-gray-100 rounded-2xl hover:border-gold transition-colors">
+                    <button class="faq-question w-full flex justify-between items-center p-6 text-left font-bold text-navy">
+                        Are you fully insured?
+                        <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer hidden p-6 pt-0 text-text-muted border-t border-gray-50">
+                        Absolutely. I am fully insured with public liability insurance for your total peace of mind. I am also DBS checked.
+                    </div>
+                </div>
+                <div class="faq-item border border-gray-100 rounded-2xl hover:border-gold transition-colors">
+                    <button class="faq-question w-full flex justify-between items-center p-6 text-left font-bold text-navy">
+                        Do I need to be home during the clean?
+                        <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer hidden p-6 pt-0 text-text-muted border-t border-gray-50">
+                        It's entirely up to you. Many of my regular clients provide a key or access code. I treat all homes with the utmost care and respect.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-pearl relative overflow-hidden">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-6xl mx-auto bg-white rounded-[3rem] shadow-2xl overflow-hidden flex flex-col lg:flex-row shadow-gold/5">
+                <div class="lg:w-2/5 bg-navy p-12 text-white flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-4xl font-royal mb-6">Let's Make Your Home Shine</h3>
+                        <p class="text-white/70 text-lg mb-10 leading-relaxed">Book a consultation or request a free quote. Chantelle personally responds to every enquiry.</p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-center space-x-4">
+                                <i data-lucide="phone" class="text-gold w-6 h-6"></i>
+                                <span>020 8123 4567</span>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <i data-lucide="mail" class="text-gold w-6 h-6"></i>
+                                <span>hello@queenofcleanpurley.co.uk</span>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <i data-lucide="instagram" class="text-gold w-6 h-6"></i>
+                                <span>@QueenOfCleanPurley</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-12 p-6 bg-white/5 rounded-2xl border border-white/10 italic text-sm">
+                        "Your trust is my priority. I look forward to meeting you and your home." - Chantelle
+                    </div>
+                </div>
+                <div class="lg:w-3/5 p-12">
+                    <h4 class="text-2xl font-royal text-navy mb-8">Request a Free Quote</h4>
+                    <form id="booking-form" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <input type="text" name="name" placeholder="Full Name" required class="w-full p-4 rounded-xl bg-pearl border border-gray-100 focus:border-gold outline-none transition-all">
+                            <input type="tel" name="phone" placeholder="Phone Number" required class="w-full p-4 rounded-xl bg-pearl border border-gray-100 focus:border-gold outline-none transition-all">
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <input type="email" name="email" placeholder="Email Address" required class="w-full p-4 rounded-xl bg-pearl border border-gray-100 focus:border-gold outline-none transition-all">
+                            <input type="text" name="postcode" placeholder="Postcode (e.g. CR8)" required class="w-full p-4 rounded-xl bg-pearl border border-gray-100 focus:border-gold outline-none transition-all">
+                        </div>
+                        <select name="serviceType" class="w-full p-4 rounded-xl bg-pearl border border-gray-100 focus:border-gold outline-none transition-all appearance-none cursor-pointer">
+                            <option value="">Select Service</option>
+                            <option value="Regular">Regular Weekly/Fortnightly</option>
+                            <option value="Deep Clean">One-Off Deep Clean</option>
+                            <option value="End of Tenancy">End of Tenancy</option>
+                            <option value="Oven Only">Kitchen/Oven Only</option>
+                        </select>
+                        <textarea name="message" rows="4" placeholder="How can I help you? (Describe your home and requirements)" class="w-full p-4 rounded-xl bg-pearl border border-gray-100 focus:border-gold outline-none transition-all"></textarea>
+                        <button type="submit" class="w-full py-5 btn-gold rounded-full font-bold text-lg tracking-wide shadow-xl shadow-gold/20">
+                            Send Quote Request ◈
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy pt-20 pb-10 text-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center space-x-2 mb-6">
+                        <img src="assets/logo-crown.svg" alt="QoC Crown" class="w-8 h-8 brightness-200">
+                        <span class="text-white font-royal text-2xl leading-tight font-bold">Queen of Clean</span>
+                    </div>
+                    <p class="text-white/50 leading-relaxed mb-6">Professional, trustworthy cleaning services with royal standards. Locally owned and operated by Chantelle Roberts.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-white/30 hover:text-gold transition-colors"><i data-lucide="facebook"></i></a>
+                        <a href="#" class="text-white/30 hover:text-gold transition-colors"><i data-lucide="instagram"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="font-royal text-gold text-lg font-bold mb-6 italic underline underline-offset-8">Quick Links</h5>
+                    <ul class="space-y-4 text-white/60">
+                        <li><a href="#home" class="hover:text-gold transition-colors">Home</a></li>
+                        <li><a href="#services" class="hover:text-gold transition-colors">Services</a></li>
+                        <li><a href="#about" class="hover:text-gold transition-colors">About Chantelle</a></li>
+                        <li><a href="#areas" class="hover:text-gold transition-colors">Areas We Cover</a></li>
+                        <li><a href="#contact" class="hover:text-gold transition-colors">Book Now</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-royal text-gold text-lg font-bold mb-6 italic underline underline-offset-8">Services</h5>
+                    <ul class="space-y-4 text-white/60">
+                        <li>Regular Housekeeping</li>
+                        <li>Deep Spring Cleaning</li>
+                        <li>End of Tenancy Specialist</li>
+                        <li>Eco-Friendly Cleaning</li>
+                        <li>Post-Renovation Cleans</li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-royal text-gold text-lg font-bold mb-6 italic underline underline-offset-8">Areas Covered</h5>
+                    <ul class="space-y-4 text-white/60">
+                        <li>Purley (CR8)</li>
+                        <li>Croydon & South Croydon</li>
+                        <li>Kenley & Whyteleafe</li>
+                        <li>Sanderstead & Selsdon</li>
+                        <li>Coulsdon & Wallington</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-white/30 text-sm">
+                <p>© 2026 Queen of Clean – Purley, London. All Rights Reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-gold transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-gold transition-colors">Terms of Service</a>
+                </div>
+                <p class="mt-4 md:mt-0">Designed with excellence in Purley.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quote Modal -->
+    <div id="quote-modal" class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4">
+        <div class="absolute inset-0 bg-navy/80 backdrop-blur-md"></div>
+        <div class="relative bg-white w-full max-w-2xl rounded-[3rem] shadow-2xl p-8 md:p-12 overflow-y-auto max-h-[90vh]">
+            <button id="close-modal" class="absolute top-6 right-6 text-navy/30 hover:text-navy transition-colors">
+                <i data-lucide="x" class="w-8 h-8"></i>
+            </button>
+            
+            <!-- Multi-Step Progress Bar -->
+            <div class="onboarding-progress flex items-center justify-center mb-10">
+                <div class="progress-step active" data-step="1">1</div>
+                <div class="progress-line h-0.5 bg-pearl mx-4 flex-1"></div>
+                <div class="progress-step" data-step="2">2</div>
+                <div class="progress-line h-0.5 bg-pearl mx-4 flex-1"></div>
+                <div class="progress-step" data-step="3">👑</div>
+            </div>
+
+            <div class="onboarding-steps">
+                <!-- Step 1: Design Your Service -->
+                <div class="onboarding-step active" id="step1">
+                    <div class="text-center mb-10">
+                        <img src="assets/logo-crown.svg" class="w-12 h-12 mx-auto mb-4">
+                        <h3 class="text-3xl font-royal text-navy mb-2">Design Your Service</h3>
+                        <p class="text-text-muted">Select the parameters of your royal cleaning.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+                        <div class="service-option active p-6 rounded-2xl border-2 border-pearl cursor-pointer text-center transition-all bg-pearl/30" data-value="Regular">
+                            <i data-lucide="broom" class="w-8 h-8 mx-auto mb-2 text-gold"></i>
+                            <span class="block font-bold">Standard</span>
+                        </div>
+                        <div class="service-option p-6 rounded-2xl border-2 border-pearl cursor-pointer text-center transition-all hover:bg-pearl/30" data-value="Deep Clean">
+                            <i data-lucide="sparkles" class="w-8 h-8 mx-auto mb-2 text-gold"></i>
+                            <span class="block font-bold">Deep</span>
+                        </div>
+                        <div class="service-option p-6 rounded-2xl border-2 border-pearl cursor-pointer text-center transition-all hover:bg-pearl/30" data-value="Move Out">
+                            <i data-lucide="truck" class="w-8 h-8 mx-auto mb-2 text-gold"></i>
+                            <span class="block font-bold">Move Out</span>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                        <div>
+                            <label class="text-xs font-bold uppercase tracking-wider text-navy/50 mb-2 block">Bedrooms</label>
+                            <select name="bedrooms" class="w-full p-4 rounded-xl bg-pearl border-transparent outline-none">
+                                <option>1 Bedroom</option>
+                                <option>2 Bedrooms</option>
+                                <option selected>3 Bedrooms</option>
+                                <option>4 Bedrooms</option>
+                                <option>5+ Bedrooms</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="text-xs font-bold uppercase tracking-wider text-navy/50 mb-2 block">Bathrooms</label>
+                            <select name="bathrooms" class="w-full p-4 rounded-xl bg-pearl border-transparent outline-none">
+                                <option>1 Bathroom</option>
+                                <option selected>2 Bathrooms</option>
+                                <option>3 Bathrooms</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="button" id="nextToStep2" class="w-full py-5 btn-gold rounded-full font-bold text-lg">Your Royal Details ◈</button>
+                </div>
+
+                <!-- Step 2: Customer Details -->
+                <div class="onboarding-step hidden" id="step2">
+                    <div class="text-center mb-10">
+                        <img src="assets/logo-crown.svg" class="w-12 h-12 mx-auto mb-4">
+                        <h3 class="text-3xl font-royal text-navy mb-2">Royal Details</h3>
+                        <p class="text-text-muted">Where shall we send our cleaning team?</p>
+                    </div>
+                    <form id="onboardingForm" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <input type="text" name="firstName" placeholder="First Name *" required class="w-full p-4 rounded-xl bg-pearl border-transparent outline-none focus:ring-2 focus:ring-gold/30">
+                            <input type="text" name="lastName" placeholder="Last Name *" required class="w-full p-4 rounded-xl bg-pearl border-transparent outline-none focus:ring-2 focus:ring-gold/30">
+                        </div>
+                        <input type="email" name="email" placeholder="Email Address *" required class="w-full p-4 rounded-xl bg-pearl border-transparent outline-none focus:ring-2 focus:ring-gold/30">
+                        <input type="tel" name="phone" placeholder="Phone Number *" required class="w-full p-4 rounded-xl bg-pearl border-transparent outline-none focus:ring-2 focus:ring-gold/30">
+                        <input type="text" name="address" placeholder="Property Address *" required class="w-full p-4 rounded-xl bg-pearl border-transparent outline-none focus:ring-2 focus:ring-gold/30">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <input type="text" name="city" placeholder="City" value="Purley" class="w-full p-4 rounded-xl bg-pearl border-transparent outline-none">
+                            <input type="text" name="postcode" placeholder="Postcode *" required class="w-full p-4 rounded-xl bg-pearl border-transparent outline-none">
+                        </div>
+                        <div class="flex gap-4">
+                            <button type="button" id="backToStep1" class="px-8 py-5 border border-pearl rounded-full font-bold text-navy/50 hover:bg-pearl/30 transition-all">Back</button>
+                            <button type="submit" class="flex-1 py-5 btn-gold rounded-full font-bold text-lg">Book Now ◈</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Step 3: Success -->
+                <div class="onboarding-step hidden text-center" id="step3">
+                    <div class="py-10">
+                        <div class="crown-icon text-6xl mb-6">👑</div>
+                        <h3 class="text-3xl font-royal text-navy mb-4">Welcome to the Family!</h3>
+                        <p class="text-text-muted mb-8 max-w-sm mx-auto">Your royal decree has been received. Chantelle will contact you shortly with a personalized walkthrough.</p>
+                        <div class="bg-pearl/50 p-6 rounded-[2rem] text-left mb-10 max-w-sm mx-auto">
+                            <div class="flex items-center gap-3 mb-3">
+                                <i data-lucide="check-circle" class="text-green-500 w-5 h-5"></i>
+                                <span class="text-sm">Service Profile Designed</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i data-lucide="mail" class="text-green-500 w-5 h-5"></i>
+                                <span class="text-sm">Personal Review Pending</span>
+                            </div>
+                        </div>
+                        <button type="button" id="finishOnboarding" class="w-full py-5 btn-gold rounded-full font-bold text-lg">Done</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/onboarding.js"></script>
+    <script>
+        // Init Lucide
+        lucide.createIcons();
+    </script>
+</body>
+</html>
